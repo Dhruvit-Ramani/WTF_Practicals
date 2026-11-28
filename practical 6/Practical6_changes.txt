@@ -8,4 +8,4 @@ What I learned: I learned that a catch block in loadPackages(fileName) handles e
 The status.textContent statement controls the text shown to the user in the fetch status area.
 
 
-GitHub Link: https://github.com/Preyas-ce/WTF-Practicals.git
+GitHub Link: https://github.com/Dhruvit-Ramani/WTF_Practicals
