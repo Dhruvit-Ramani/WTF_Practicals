@@ -10,4 +10,4 @@ In practical 5's index.html, each value controls text or border colour for inval
 Changing only the colour value preserves the existing form structure and JavaScript validation behaviour.
 
 
-GitHub Link: https://github.com/Preyas-ce/WTF-Practicals.git
+GitHub Link: https://github.com/Dhruvit-Ramani/WTF_Practicals
