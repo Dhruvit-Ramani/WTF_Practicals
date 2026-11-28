@@ -9,4 +9,4 @@ What I learned: I learned that text.style.color changes the CSS colour applied t
 The styleBtn event listener finds the changeText element and changes its style when the button is clicked.
 This practical shows how a JavaScript event handler can directly update an HTML element's appearance.
 
-GitHub Link: https://github.com/Preyas-ce/WTF-Practicals.git
+GitHub Link: https://github.com/Dhruvit-Ramani/WTF_Practicals
